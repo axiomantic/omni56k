@@ -7,5 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Updated Polyform template from `v0.2.2` to `v0.8.1` (bounded Nim test runner with `just test-fast` and portable timeout fallback, cross-workspace `ccache` + `-ffile-prefix-map` support in `config.nims` and `.envrc`, project-scoped `nimcache/` isolation, Nimony 3.0 CI compatibility check, branch protection ruleset/script, and re-armable onboarding tooling).
+
 ### Added
 - Initial project scaffolding via Polyform.
