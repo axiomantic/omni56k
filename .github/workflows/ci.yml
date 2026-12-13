@@ -67,3 +67,13 @@ jobs:
       - name: Test
         run: nimble test
         continue-on-error: ${{ matrix.nim-version == 'devel' }}
+
+      - name: Nimony 3.0 Compatibility Check
+        if: ${{ matrix.nim-version == 'devel' }}
+        continue-on-error: true
+        run: |
+          if command -v nimony >/dev/null 2>&1; then
+            nimony check src/omni56k.nim
+          else
+            nim check --experimental:strictFuncs --experimental:strictDefs src/omni56k.nim
+          fi
